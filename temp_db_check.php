@@ -1,0 +1,1 @@
+<?php try { $pdo = new PDO("mysql:host=127.0.0.1;dbname=daakyehene_motors;charset=utf8mb4", "root", "", array(PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION)); $res = $pdo->query("SHOW TABLES")->fetchAll(PDO::FETCH_ASSOC); echo "OK:" . count($res); } catch (Exception $e) { echo "ERR:" . $e->getMessage(); } ?>
